@@ -13,12 +13,10 @@ const myPlaylist = [
 const ranker = new PlaylistRanker(myPlaylist)
 
 // 1. Simulate a few initial random swipes
-console.log('--- Initial Random Phase ---')
 ranker.addSwipe('Espresso', 'Symphony', 'Strong Win A')
 ranker.addSwipe('Birds of a Feather', 'Good Luck, Babe!', 'Tie')
 
 // 2. Ask the system what to swipe next
-console.log('\n--- Suggesting Next Match ---')
 for (let i = 0; i < 3; i++) {
   const pair = ranker.getNextPair()
   if (pair) {
